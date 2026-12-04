@@ -35,7 +35,7 @@ modules:
       env:
         PUB_CACHE: /run/build/digitales_register/.pub-cache
     build-commands:
-      - setup-flutter.sh
+      - setup-flutter.sh -C .
       - dart run build_runner build
       - flutter build linux --release --no-pub
       - cp -r $BUNDLE_PATH /app/io.github.tobias_bucci.digitales_register
@@ -47,7 +47,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/Tobias-Bucci/digitales_register.git
-        commit: f70eff70e057c385892176f7cfaea6a4e2527860
+        commit: fbcec00bafccc8e87777070ce161d2c92dd0b04a
       - generated/sources/pubspec.json
     modules:
-      - generated/modules/flutter-sdk-3.47.6.json
+      - generated/modules/flutter-sdk-3.47.7.json
